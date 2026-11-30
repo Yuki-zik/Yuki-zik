@@ -40,7 +40,7 @@ A rolling 365-day report, refreshed weekly. Click the image to open the full-siz
 </p>
 
 <!-- REPORT_STATUS:START -->
-Last successful refresh: **2026-11-23 10:47:38 UTC** · Period: **2025-11-24 → 2026-11-23** · AI summary: **fallback**.
+Last successful refresh: **2026-11-30 11:37:06 UTC** · Period: **2025-12-01 → 2026-11-30** · AI summary: **ai**.
 <!-- REPORT_STATUS:END -->
 
 [Report workflow](https://github.com/Yuki-zik/Yuki-zik/actions/workflows/yearly-report.yml) · [Data snapshot](./assets/github-annual-report.json) · [Automation configuration](./PROFILE_AUTOMATION.md)
