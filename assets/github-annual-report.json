@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T11:37:06.967Z",
+  "generatedAt": "2026-12-07T11:35:24.964Z",
   "year": 2026,
   "timezone": "Asia/Shanghai",
   "username": "Yuki-zik",
   "dateRange": {
-    "start": "2025-12-01",
-    "end": "2026-11-30"
+    "start": "2025-12-08",
+    "end": "2026-12-07"
   },
   "isRolling": true,
   "profile": {
@@ -16,16 +16,16 @@
     "followers": 3,
     "following": 5
   },
-  "aiMode": "ai",
-  "aiReason": null,
+  "aiMode": "fallback",
+  "aiReason": "This operation was aborted",
   "rateLimit": {
-    "remaining": 4987,
-    "resetAt": "2026-11-30T12:17:25Z"
+    "remaining": 4999,
+    "resetAt": "2026-12-07T12:35:03Z"
   },
   "stats": {
-    "totalContributions": 495,
+    "totalContributions": 504,
     "totalDaysConsidered": 365,
-    "activeDays": 83,
+    "activeDays": 86,
     "averageContributionsPerDay": 1.4,
     "maxContributionsInADay": 40,
     "maxContributionsDate": "2026-10-18",
@@ -49,7 +49,8 @@
       3,
       19,
       184,
-      54
+      54,
+      9
     ],
     "monthlyLabels": [
       "25/12月",
@@ -63,14 +64,15 @@
       "26/8月",
       "26/9月",
       "26/10月",
-      "26/11月"
+      "26/11月",
+      "26/12月"
     ],
     "weekdayContributions": [
       111,
       83,
-      29,
-      49,
-      95,
+      32,
+      51,
+      99,
       50,
       78
     ],
@@ -85,7 +87,7 @@
       "description": "A-Znk的blog：记录大模型系统、模型安全、Agent 工程与 AI Coding 实践，分享技术笔记与研究论文。",
       "stars": 0,
       "forks": 0,
-      "commits": 200
+      "commits": 209
     },
     {
       "nameWithOwner": "Yuki-zik/taskvision",
@@ -107,47 +109,48 @@
   "topLanguages": [
     {
       "language": "TypeScript",
-      "bytes": 2582896,
-      "ratio": 0.45375245375245377
+      "bytes": 2589566,
+      "ratio": 0.4535422242390817
     },
     {
       "language": "Python",
       "bytes": 1252198,
-      "ratio": 0.21998094971067944
+      "ratio": 0.21931268255287936
     },
     {
       "language": "JavaScript",
-      "bytes": 731892,
-      "ratio": 0.12857575019737183
+      "bytes": 736667,
+      "ratio": 0.1290214613968254
     },
     {
       "language": "CSS",
-      "bytes": 648961,
-      "ratio": 0.11400677616893833
+      "bytes": 649088,
+      "ratio": 0.11368268476142221
     },
     {
       "language": "Astro",
-      "bytes": 309320,
-      "ratio": 0.05434005434005434
+      "bytes": 315093,
+      "ratio": 0.05518607367495749
     }
   ],
   "aiSummary": {
-    "mode": "ai",
-    "intro": "Yuki-zik 在过去365天内共完成了495项贡献，日均贡献1.4项。",
+    "mode": "fallback",
+    "intro": "你在 过去一年 保持了稳定的 GitHub 活跃度，全年贡献 504 次，日均 1.4 次。",
     "sections": [
       {
-        "heading": "贡献概览",
-        "content": "Yuki-zik 在过去365天内共完成495项贡献，日均1.4项。其活动峰值出现在2026年10月18日，单日贡献达40项，该月是贡献最活跃的月份；期间共创建或参与了8个issues。"
+        "heading": "活跃节奏",
+        "content": "贡献峰值集中在 10月，最长连续打卡 8 天。"
       },
       {
-        "heading": "节奏与稳定性",
-        "content": "最长连续贡献记录为8天。最长贡献间隔为51天。"
+        "heading": "高光时刻",
+        "content": "10 月 18 日 达到 40 次贡献"
       },
       {
-        "heading": "技术与项目",
-        "content": "主要贡献语言为TypeScript、Python和JavaScript。贡献最多的仓库是Yuki-zik/myblog（200项），其次是Yuki-zik/taskvision（50项）和Yuki-zik/Yuki-zik（47项）。"
+        "heading": "协作信号",
+        "content": "你在 过去一年 共参与 8 个 Issues，最长休息间隔 51 天（12 月 23 日 - 2 月 11 日）。"
       }
-    ]
+    ],
+    "reason": "This operation was aborted"
   },
   "dataScope": {
     "contributions": "GitHub contribution calendar visible to the configured token; not all commits or all private activity",
