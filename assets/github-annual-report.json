@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:35:24.964Z",
+  "generatedAt": "2026-12-14T17:27:24.916Z",
   "year": 2026,
   "timezone": "Asia/Shanghai",
   "username": "Yuki-zik",
   "dateRange": {
-    "start": "2025-12-08",
-    "end": "2026-12-07"
+    "start": "2025-12-16",
+    "end": "2026-12-15"
   },
   "isRolling": true,
   "profile": {
@@ -16,14 +16,14 @@
     "followers": 3,
     "following": 5
   },
-  "aiMode": "fallback",
-  "aiReason": "This operation was aborted",
+  "aiMode": "ai",
+  "aiReason": null,
   "rateLimit": {
-    "remaining": 4999,
-    "resetAt": "2026-12-07T12:35:03Z"
+    "remaining": 4998,
+    "resetAt": "2026-12-14T18:27:22Z"
   },
   "stats": {
-    "totalContributions": 504,
+    "totalContributions": 507,
     "totalDaysConsidered": 365,
     "activeDays": 86,
     "averageContributionsPerDay": 1.4,
@@ -38,7 +38,7 @@
     "maxContributionsMonth": "2026-10",
     "maxMonthlyContributions": 184,
     "monthlyContributions": [
-      37,
+      36,
       0,
       82,
       57,
@@ -50,7 +50,7 @@
       19,
       184,
       54,
-      9
+      13
     ],
     "monthlyLabels": [
       "25/12月",
@@ -69,17 +69,17 @@
     ],
     "weekdayContributions": [
       111,
-      83,
+      87,
       32,
       51,
       99,
-      50,
+      49,
       78
     ],
     "busiestWeekday": 0
   },
-  "issuesCount": 8,
-  "prCount": 115,
+  "issuesCount": 9,
+  "prCount": 117,
   "topRepos": [
     {
       "nameWithOwner": "Yuki-zik/myblog",
@@ -134,23 +134,22 @@
     }
   ],
   "aiSummary": {
-    "mode": "fallback",
-    "intro": "你在 过去一年 保持了稳定的 GitHub 活跃度，全年贡献 504 次，日均 1.4 次。",
+    "mode": "ai",
+    "intro": "在过去365天（2026年滚动周期）中，Yuki-zik 共计产生 507 次贡献，日均贡献 1.4 次。",
     "sections": [
       {
-        "heading": "活跃节奏",
-        "content": "贡献峰值集中在 10月，最长连续打卡 8 天。"
+        "heading": "贡献概览",
+        "content": "年度总贡献量为 507 次，期间提交了 9 个 issues。最活跃的月份为 2026年10月，单日最高峰值出现在 2026-10-18，当天贡献达到 40 次。"
       },
       {
-        "heading": "高光时刻",
-        "content": "10 月 18 日 达到 40 次贡献"
+        "heading": "节奏与稳定性",
+        "content": "最长连续贡献记录为 8 天，最长无贡献间隔为 51 天。整体呈现出阶段性集中开发的节奏。"
       },
       {
-        "heading": "协作信号",
-        "content": "你在 过去一年 共参与 8 个 Issues，最长休息间隔 51 天（12 月 23 日 - 2 月 11 日）。"
+        "heading": "技术与项目",
+        "content": "核心开发语言排名为 TypeScript、Python 和 JavaScript。最主要的活跃仓库为 Yuki-zik/myblog（209次）、Yuki-zik/taskvision（50次）和 Yuki-zik/Yuki-zik（47次）。"
       }
-    ],
-    "reason": "This operation was aborted"
+    ]
   },
   "dataScope": {
     "contributions": "GitHub contribution calendar visible to the configured token; not all commits or all private activity",
