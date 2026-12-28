@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T08:56:18.860Z",
+  "generatedAt": "2026-12-28T09:50:39.480Z",
   "year": 2026,
   "timezone": "Asia/Shanghai",
   "username": "Yuki-zik",
   "dateRange": {
-    "start": "2025-12-22",
-    "end": "2026-12-21"
+    "start": "2025-12-29",
+    "end": "2026-12-28"
   },
   "isRolling": true,
   "profile": {
@@ -13,32 +13,32 @@
     "login": "Yuki-zik",
     "bio": "I hope to have some thoughts on this era of great change.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/145305286?u=b80ad4a3f9712c7331c066e889c4274be90104eb&v=4",
-    "followers": 3,
+    "followers": 4,
     "following": 5
   },
   "aiMode": "ai",
   "aiReason": null,
   "rateLimit": {
-    "remaining": 4997,
-    "resetAt": "2026-12-21T09:56:16Z"
+    "remaining": 4999,
+    "resetAt": "2026-12-28T10:50:36Z"
   },
   "stats": {
-    "totalContributions": 490,
+    "totalContributions": 473,
     "totalDaysConsidered": 365,
-    "activeDays": 82,
+    "activeDays": 81,
     "averageContributionsPerDay": 1.3,
     "maxContributionsInADay": 40,
     "maxContributionsDate": "2026-10-18",
     "longestStreak": 8,
     "longestStreakStartDate": "2026-03-18",
     "longestStreakEndDate": "2026-03-25",
-    "longestGap": 51,
-    "longestGapStartDate": "2025-12-23",
+    "longestGap": 45,
+    "longestGapStartDate": "2025-12-29",
     "longestGapEndDate": "2026-02-11",
     "maxContributionsMonth": "2026-10",
     "maxMonthlyContributions": 184,
     "monthlyContributions": [
-      17,
+      0,
       0,
       82,
       57,
@@ -69,7 +69,7 @@
     ],
     "weekdayContributions": [
       107,
-      87,
+      70,
       31,
       51,
       96,
@@ -79,7 +79,7 @@
     "busiestWeekday": 0
   },
   "issuesCount": 9,
-  "prCount": 96,
+  "prCount": 78,
   "topRepos": [
     {
       "nameWithOwner": "Yuki-zik/myblog",
@@ -135,19 +135,19 @@
   ],
   "aiSummary": {
     "mode": "ai",
-    "intro": "在过去的365天（2026滚动年度）中，Yuki-zik 共完成 490 次贡献，日均贡献 1.3 次。",
+    "intro": "在过去的365天内，Yuki-zik 共完成 473 次贡献，日均贡献 1.3 次，技术栈以 TypeScript 和 Python 为主。",
     "sections": [
       {
         "heading": "贡献概览",
-        "content": "年度总贡献量为 490，其中包含 9 次 issues 记录。主要活跃仓库为 Yuki-zik/myblog（210次）、Yuki-zik/taskvision（50次）和 Yuki-zik/Yuki-zik（48次）。"
+        "content": "全年总贡献量为 473 次，其中提交了 9 个 issues。核心仓库为 Yuki-zik/myblog（贡献 210 次）、Yuki-zik/taskvision（50 次）与 Yuki-zik/Yuki-zik（48 次）。"
       },
       {
         "heading": "节奏与稳定性",
-        "content": "最活跃的月份出现在 2026年10月，单日最高峰值出现在 2026年10月18日（单日贡献 40 次）。全年最长连续贡献天数为 8 天，最长贡献间隔为 51 天。"
+        "content": "最活跃的月份为 2026 年 10 月，单日最高贡献出现在 2026 年 10 月 18 日，达到 40 次。全年最长连续贡献为 8 天，最长间隔期为 45 天。"
       },
       {
         "heading": "技术与项目",
-        "content": "在使用的技术栈中，排名前三的语言依次为 TypeScript、Python 和 JavaScript。核心代码活动高度集中于个人博客及任务管理相关仓库。"
+        "content": "主要使用的前三位编程语言依次为 TypeScript、Python 和 JavaScript。项目贡献高度集中于个人博客及视觉化任务管理工具。"
       }
     ]
   },
